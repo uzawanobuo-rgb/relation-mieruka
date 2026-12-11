@@ -1,0 +1,9 @@
+mieruka-settings*
+!mieruka-settings.example.txt
+mieruka.env
+mieruka.env.txt
+state.json
+state.tmp
+*.tmp
+mieruka.png
+__pycache__/

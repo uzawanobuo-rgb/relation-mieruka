@@ -1,0 +1,15 @@
+# リレーション未処理の見える化の設定ファイル
+# このファイルは mieruka.py と同じフォルダに、この名前（mieruka-settings.txt）のまま置いてください。チャットやメールには貼らないでください。
+
+# リレーションのURL「https://○○○.relationapp.jp」の ○○○ の部分
+RELATION_SUBDOMAIN=ここに書く
+
+# 発行したAPIトークン（= のあとにそのまま貼る）
+RELATION_TOKEN=ここに貼る
+
+# --- ここから下は今は空のままでOK ---
+# 数える受信箱のID（カンマ区切り）。空なら、トークンで読める受信箱をすべて数える
+RELATION_BOX_IDS=
+# Slack配信を始めるときに使う
+SLACK_BOT_TOKEN=
+SLACK_CHANNEL_ID=
